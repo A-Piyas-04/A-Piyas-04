@@ -3,7 +3,6 @@
 <div align="center">
 
 <a href="https://github.com/A-Piyas-04"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C9184A&center=true&vCenter=true&width=600&lines=Software+Engineering+%40+IUT;AI%2FML+Applications+Developer;Full-Stack+Engineer;Turning+research+ideas+into+real+products" alt="Typing animation" /></a>
-
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=A-Piyas-04&style=flat&color=701A3D&label=PROFILE+VIEWS" alt="Profile views" />
